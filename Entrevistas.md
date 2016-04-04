@@ -1,3 +1,4 @@
-[Entrevista n°1](https://onedrive.live.com/redir.aspx?cid=97093ce419fecd31&resid=97093CE419FECD31%21107&parId=97093CE419FECD31%21106&authkey=%21&Bpub=SDX.SkyDrive&Bsrc=Share&ref=name)
+[Entrevista n°1](https://onedrive.live.com/redir?resid=97093CE419FECD31!109&authkey=!AIUIY1TaklHwhuw&ithint=file%2cpdf)
 
 ***
+[Entrevista n°2](https://onedrive.live.com/redir?resid=97093CE419FECD31!110&authkey=!ADEcUoKmafLhIh8&ithint=file%2cpdf)
