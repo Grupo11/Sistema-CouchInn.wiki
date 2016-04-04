@@ -1,12 +1,12 @@
 
 ***
 # 21/03/2016 - 12:00 am
-Se realizó la primera entrevista con el dueño de la empresa CouchInn.
+Se realizó la primera entrevista (vía e-mail) con el dueño de la empresa CouchInn.
 
 
 ***
 # 31/03/2016 - 09:00 am
-Se realizó la segunda entrevista con el dueño de la empresa CouchInn.
+Se realizó la segunda entrevista (presencial) con el dueño de la empresa CouchInn.
 
 ***
 # 04/04/2016 - 07:30 pm
