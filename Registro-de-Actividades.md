@@ -11,3 +11,12 @@ Se realizó la segunda entrevista (presencial) con el dueño de la empresa Couch
 ***
 # 04/04/2016 - 07:30 pm
 Se agregó la documentación de la entrevista n°1, la entrevista n°2 y del SRS.
+
+***
+
+# 07/04/2016 - 09:00 am
+Se llevó a cabo una reunión con el dueño, para planificar las historias de usuario.
+
+***
+# 11/04/2016 - 11:00 am
+Se reunió el grupo de desarrollo de software para elaborar parte de las historias de usuario,y el diagrama de entidad relación (DER).
