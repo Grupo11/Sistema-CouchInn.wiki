@@ -1,15 +1,15 @@
-# Semana del 28/03
-## Scrum Master: Victoria Talerico.
+## Semana del 28/0
+### Scrum Master: Victoria Talerico.
 Colaboradores: Juan Melichio y Marianela Gauto.
 
 ***
-# Semana del 04/04
-## Scrum Master: Juan Melichio.
+## Semana del 04/04
+### Scrum Master: Juan Melichio.
 Colaboradores: Marianela Gauto y Victoria Talerico.
 
 ***
-# Semana del 11/04
-## Scrum Master: Marianela Gauto.
+## Semana del 11/04
+### Scrum Master: Marianela Gauto.
 Colaboradores: Victoria Talerico y Juan Melichio.
 
 ***
