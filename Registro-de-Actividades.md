@@ -25,5 +25,5 @@ Se reunió el grupo de desarrollo de software para elaborar parte de las histori
 # 14/04/2016 - 09:00 am
 Se llevó a cabo una reunión con el dueño, para seguir con la elaboración de las historias de usuario y diseño de entidad-relación.
 ***
-# 19/04/2016 - 16:20 am
+# 19/04/2016 - 16:20 pm
 Se subió el material correspondiente a la segunda entrega.
