@@ -1,0 +1,1 @@
+[DER](https://onedrive.live.com/redir?resid=97093CE419FECD31!112&authkey=!AFedhJTQXzHm6Hk&ithint=file%2cpdf)
