@@ -13,3 +13,8 @@ Colaboradores: Marianela Gauto y Victoria Talerico.
 Colaboradores: Victoria Talerico y Juan Melichio.
 
 ***
+## Semana del 18/04
+### Scrum Master: Victoria Talerico.
+Colaboradores: Marianela Gauto y Juan Melichio.
+
+***
