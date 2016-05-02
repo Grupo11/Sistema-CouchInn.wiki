@@ -29,6 +29,6 @@ Se llevó a cabo una reunión con el dueño, para seguir con la elaboración de 
 Se subió el material correspondiente a la segunda entrega.
 ***
 # 28/04/2016 - 10:00 am
-El grupo se reunió para desarrollar el Plan de Gestión del Proyecto.
+El grupo de desarrollo se reunió para desarrollar el Plan de Gestión del Proyecto.
 
 ***
