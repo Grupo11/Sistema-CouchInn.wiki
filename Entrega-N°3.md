@@ -1,0 +1,1 @@
+[PGP 1.0](https://onedrive.live.com/redir?resid=97093CE419FECD31!121&authkey=!AFAlt63GUQkOBJU&ithint=file%2cdoc)
