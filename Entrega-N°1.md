@@ -7,4 +7,4 @@
 [Documento SRS Versión 1](https://onedrive.live.com/redir?resid=F90CB9A75007905C%21115&authkey=%21AMAGtRlOjwxhpKM)
 
 ***
-[Documento SRS Versión 2]
+Documento SRS Versión 2
