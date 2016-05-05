@@ -11,7 +11,7 @@ Se realizó la segunda entrevista (presencial) con el dueño de la empresa Couch
 ***
 # 04/04/2016 - 07:30 pm
 Se agregó la documentación de la entrevista n°1, la entrevista n°2 y del SRS.
-
+## 
 ***
 
 # 07/04/2016 - 09:00 am
@@ -32,3 +32,8 @@ Se subió el material correspondiente a la segunda entrega.
 El grupo de desarrollo se reunió para desarrollar el Plan de Gestión del Proyecto.
 
 ***
+# 4/05/2026 - 15:00 pm
+El grupo subió la entrega número tres, (PGP) y las nuevas versiones correspondientes a los cambios realizados en las entregas uno y dos.
+
+***
+
