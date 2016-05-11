@@ -36,4 +36,8 @@ El grupo de desarrollo se reunió para desarrollar el Plan de Gestión del Proye
 El grupo subió la entrega número tres, (PGP) y las nuevas versiones correspondientes a los cambios realizados en las entregas uno y dos.
 
 ***
+# 9/05/2026 - 15:00 pm
+El grupo se reunió a analizar los riesgos que pueden surgir en el proyecto, junto con su probabilidad e impacto; también se elaboró el documento de diseño de interfaces.
+
+***
 
