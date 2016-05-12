@@ -40,4 +40,8 @@ El grupo subió la entrega número tres, (PGP) y las nuevas versiones correspond
 El grupo se reunió a analizar los riesgos que pueden surgir en el proyecto, junto con su probabilidad e impacto; también se elaboró el documento de diseño de interfaces.
 
 ***
+# 12/05/2026 - 09:00 pm
+El grupo se reunió con el cliente para analizar en detalle la interfaz gráfica del usuario .
+
+***
 
