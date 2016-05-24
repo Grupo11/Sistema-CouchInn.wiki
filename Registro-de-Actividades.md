@@ -32,16 +32,20 @@ Se subió el material correspondiente a la segunda entrega.
 El grupo de desarrollo se reunió para desarrollar el Plan de Gestión del Proyecto.
 
 ***
-# 4/05/2026 - 15:00 pm
+# 4/05/2016 - 15:00 pm
 El grupo subió la entrega número tres, (PGP) y las nuevas versiones correspondientes a los cambios realizados en las entregas uno y dos.
 
 ***
-# 9/05/2026 - 15:00 pm
+# 9/05/2016 - 15:00 pm
 El grupo se reunió a analizar los riesgos que pueden surgir en el proyecto, junto con su probabilidad e impacto; también se elaboró el documento de diseño de interfaces.
 
 ***
-# 12/05/2026 - 09:00 pm
+# 12/05/2016 - 09:00 pm
 El grupo se reunió con el cliente para analizar en detalle la interfaz gráfica del usuario .
+
+***
+# 24/05/2016 - 12:00 pm
+El grupo se reunió a desarrollar las funcionalidades de iniciar sesión y registrarse del sistema
 
 ***
 
